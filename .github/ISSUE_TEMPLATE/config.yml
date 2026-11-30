@@ -1,0 +1,6 @@
+# Blank issues stay on: the app's crash dialog opens a prefilled one.
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/MartinHar/braceray/security/advisories/new
+    about: Please report vulnerabilities privately, not as an issue.

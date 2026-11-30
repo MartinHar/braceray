@@ -1,0 +1,29 @@
+Braceray License (Freeware)
+
+Copyright (c) 2026 Martin Harutyunyan. All rights reserved.
+
+Braceray is free of charge. You may download, install and use it on any number of
+computers, for personal or commercial purposes.
+
+You may not:
+  1. modify, adapt or translate Braceray, or create derivative works based on it;
+  2. reverse engineer, decompile or disassemble it, except where applicable law
+     expressly permits this despite this limitation;
+  3. sell, rent, lease or sublicense it, or charge a fee for it;
+  4. redistribute it, except unmodified copies of the official downloads, free of
+     charge and together with this license;
+  5. remove or alter any copyright notices or license files.
+
+All rights not expressly granted here are reserved by the copyright holder.
+
+Third-party components: Braceray includes open-source components that are licensed
+under their own terms. They are listed, with their full license texts, in
+THIRD_PARTY_LICENSES.md. Nothing in this license limits your rights under those
+licenses for those components.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
+OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
