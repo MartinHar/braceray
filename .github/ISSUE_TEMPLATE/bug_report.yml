@@ -11,7 +11,7 @@ body:
     attributes:
       label: Braceray version
       description: "? → About Braceray"
-      placeholder: "0.2.0"
+      placeholder: "1.0.1"
     validations:
       required: true
   - type: input
