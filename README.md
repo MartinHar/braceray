@@ -38,11 +38,22 @@ parsed into memory as a whole, so a 2 GB file does not need 20 GB of RAM.
 - **Table view** (Ctrl/Cmd+4) for arrays of objects and JSON Lines records: columns found from a
   sample, sort by any column (millions of rows in under a second), resize / move / hide columns
   (kept per file), open nested values one level down, copy cells as TSV for spreadsheets.
+- **Compare two files** of any size (two 1 GB files in about a second): array elements paired by
+  position, by a key such as `id`, or best match; key order and number spelling can be ignored.
+  The results list every change with both values, filter chips and F7 / Shift+F7; the selected
+  change is shown side by side with the changed part marked. Export the differences as JSON or as
+  a JSON Patch (RFC 6902). `braceray --compare a.json b.json` starts one from the command line.
+- **Export**: search or JSONPath matches to JSON or JSON Lines (the whole record, the nearest
+  object or the value; as in the file, pretty or minified); any array or the table to **CSV**
+  (pick and order columns, nested values as JSON text or `customer.email` columns, `,` / `;` /
+  tab, BOM for Excel, formula protection). Records kept as in the file are written at over
+  2 GB per second; a stopped export leaves no file.
+- **Convert to UTF-8**: UTF-16 and UTF-32 files are turned into a UTF-8 copy and opened.
 - A calm native look: sidebar with open and recent files, Tree · Split · Raw · Table
   (Ctrl/Cmd+1 / 2 / 3 / 4), dark, light and system themes, six accent colours.
 
-Planned: export to JSON / CSV (v1); diff of two big files (v2); a command-line tool, JSON Schema
-validation and type generation (v2.1). Out of scope: editing, cloud features, accounts, telemetry.
+Planned: comparing one file with up to four others, a command-line tool, JSON Schema validation
+and type generation (v2.1). Out of scope: editing, cloud features, accounts, telemetry.
 
 ## Install
 
@@ -86,8 +97,9 @@ Check a download against `SHA256SUMS.txt` from the same release:
 | `Mod+L` | Go to line, `line:col`, `@offset` or path (`$.items[3].id`) |
 | `Mod+Shift+C` | Copy the path of the selection |
 | `Mod+C` | Copy the selected value (tree) or text (raw view) |
-| `Mod+1` / `Mod+2` / `Mod+3` | Tree · Split · Raw |
+| `Mod+1` / `Mod+2` / `Mod+3` / `Mod+4` | Tree · Split · Raw · Table |
 | `Mod+0` | Show / hide the sidebar |
+| `F7` / `Shift+F7` | Next / previous difference (compare) |
 | `↓` in the empty search box | Recent searches |
 | `←` `→` `↑` `↓`, `Home` / `End`, `PageUp` / `PageDown`, `Enter`, `*` | Navigate, expand, collapse |
 | `Ctrl+Shift+D` | Frame-time overlay |
@@ -126,8 +138,8 @@ Other desktop viewers for large JSON files, as described on their own websites a
 | Regex search | ✅ | ✅ | – | ✅ | – |
 | JSONPath queries | ✅ | – | ✅ | – | – |
 | NDJSON / JSON Lines | ✅ | ✅ | – | ✅ | – |
-| Export to CSV | 🔜 | ✅ | – | ✅ | – |
-| Diff two files | 🔜 | – | ❌ (not yet) | – | ✅ (up to 200 MB) |
+| Export to CSV | ✅ | ✅ | – | ✅ | – |
+| Diff two files | ✅ (no size limit; tested with 2 × 1 GB) | – | ❌ (not yet) | – | ✅ (up to 200 MB) |
 | Editing | ❌ (read-only by design) | – | ❌ | ❌ | ✅ (up to 200 MB) |
 | Index cache (instant re-open) | ✅ | – | – | – | – |
 | Invalid JSON: exact line / column | ✅ | – | – | – | – |

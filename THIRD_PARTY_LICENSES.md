@@ -12,7 +12,7 @@ under *Bundled fonts* at the end). Icons are drawn by Braceray's own code. The s
 
 ## Overview
 
-- MIT License (378 crates)
+- MIT License (381 crates)
 - Unicode License v3 (20 crates)
 - Apache License 2.0 (14 crates)
 - Boost Software License 1.0 (3 crates)
@@ -2131,6 +2131,7 @@ DEALINGS IN THE SOFTWARE.
 ## MIT License
 
 Used by:
+- fs4 1.1.1
 - unicode-properties 0.1.5
 - unicode-segmentation 1.13.3
 - unicode-width 0.2.3
@@ -5004,10 +5005,12 @@ Used by:
 - windows-future 0.3.2
 - windows-implement 0.60.2
 - windows-interface 0.59.3
+- windows-link 0.101.0
 - windows-link 0.2.1
 - windows-numerics 0.3.1
 - windows-result 0.4.1
 - windows-strings 0.5.1
+- windows-sys 0.101.0
 - windows-sys 0.52.0
 - windows-sys 0.59.0
 - windows-sys 0.61.2
