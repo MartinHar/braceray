@@ -1288,10 +1288,10 @@ Apache License
 ## Apache License 2.0
 
 Used by:
-- ab_glyph 0.2.32
+- ab_glyph 0.2.33
 - ab_glyph_rasterizer 0.1.10
 - accesskit_winit 0.34.2
-- owned_ttf_parser 0.25.1
+- owned_ttf_parser 0.25.3
 - spirv 0.4.0+sdk-1.4.341.0
 
 ```text
@@ -5443,11 +5443,11 @@ Used by:
 - rustix 1.1.6
 - rustversion 1.0.23
 - send_wrapper 0.6.0
-- serde 1.0.229
+- serde 1.0.230
 - serde_bytes 0.11.19
-- serde_core 1.0.229
-- serde_derive 1.0.229
-- serde_json 1.0.154
+- serde_core 1.0.230
+- serde_derive 1.0.230
+- serde_json 1.0.157
 - serde_repr 0.1.21
 - simd_cesu8 1.2.0
 - smol_str 0.2.2
