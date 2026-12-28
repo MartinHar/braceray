@@ -81,6 +81,14 @@ To open `.json` files by double-click: right-click a file → *Open with* → *C
 `Braceray-<version>-linux-x64.tar.gz` contains the `braceray` binary. It needs the usual
 GTK / X11 / Wayland libraries.
 
+For an entry with the icon in the applications menu, run this in the extracted folder:
+
+```sh
+install -Dm755 braceray ~/.local/bin/braceray
+install -Dm644 braceray.png ~/.local/share/icons/hicolor/256x256/apps/braceray.png
+install -Dm644 braceray.desktop ~/.local/share/applications/braceray.desktop
+```
+
 Check a download against `SHA256SUMS.txt` from the same release:
 `shasum -a 256 <file>` (macOS / Linux) or `Get-FileHash <file>` (PowerShell).
 
